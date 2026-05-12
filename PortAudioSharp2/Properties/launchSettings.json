@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "PortAudioSharp2": {
+      "commandName": "Project",
+      "commandLineArgs": "--device 0\r\n"
+    }
+  }
+}

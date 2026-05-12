@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Microphone.Audio": {
+      "commandName": "Project",
+      "commandLineArgs": "--device 0\r\n"
+    }
+  }
+}

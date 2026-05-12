@@ -1,0 +1,25 @@
+<Solution>
+  <Folder Name="/Solution Items/" />
+  <Project Path="File.Yolo26/File.Yolo26.csproj" Id="572d307b-15a6-4ab3-b715-8535aeebcb70" />
+  <Project Path="ImageSharpBenchmark/ImageSharpBenchmark.csproj" Id="f9332003-d6f5-49bf-95b6-2afec5de8846" />
+  <Project Path="Microphone.Audio/Microphone.Audio.csproj" Id="922eeebb-c0ba-4d1b-a0b0-7149d76cbce5" />
+  <Project Path="ONNXInferenceBenchmark/ONNXInferenceBenchmark.csproj" Id="1b486bfe-e340-48a1-8e12-91c7ab9189b5" />
+  <Project Path="OnnxPopulation/OnnxPopulationBenchmark.csproj" Id="64e49046-37c7-4c3c-8213-c8efc15fbf76" />
+  <Project Path="PortAudioCondensed/PortAudioCondensed.csproj" Id="bc2c59a9-6a80-4e74-938f-98c1a488b106" />
+  <Project Path="PortAudioSharp2/PortAudioSharp2.csproj" Id="5f6733e1-e7cb-4016-9f77-e06c696bb559" />
+  <Project Path="RabbitOM.Streaming/RabbitOM.Streaming.csproj" Id="09233582-17ed-40d4-bc6a-309ecfdb116b" />
+  <Project Path="RabbitON.Streaming.Net/RabbitON.Streaming.Net.csproj" Id="24a5113f-9507-4095-8296-34c389aa0fb1" />
+  <Project Path="SecurityCamera.Discovery/SecurityCamera.Discovery.csproj" />
+  <Project Path="SecurityCamera.Image/SecurityCamera.Image.csproj" />
+  <Project Path="SecurityCamera.Video/SecurityCamera.Video.csproj" />
+  <Project Path="SecurityCamera.Yolo26/SecurityCamera.Yolo26.csproj" Id="ff367a6e-8bed-4a4c-8813-4a242ddc0ce7" />
+  <Project Path="SkaiSharpScale/SkaiSharpScale.csproj" Id="532c05e0-5070-4765-b4d1-bf10d6c13a88" />
+  <Project Path="SkiaSharpBenchmark/SkiaSharpBenchmark.csproj" Id="66fa9ff1-ecaf-45ca-a009-4293a792695f" />
+  <Project Path="SkiaSharpLetterBox/SkiaSharpLetterBox.csproj" Id="23c1c814-865a-4e70-bf5f-fb7724ebbf94" />
+  <Project Path="SkiaSharpPillarBox/SkiaSharpPillarBox.csproj" Id="ab3d7139-2fa3-4e48-b5ad-052533a30740" />
+  <Project Path="SkiaTensorPopulationBenchmark/SkiaTensorPopulationBenchmark.csproj" Id="b0c2fac1-c30d-475e-b900-f02ff8736191" />
+  <Project Path="Yolo26LetterBoxBasic/Yolo26LetterBoxBasic.csproj" Id="47391437-b175-41a6-8c44-6d4e09a14cf0" />
+  <Project Path="YoloLetterbox/YoloLetterbox.csproj" Id="2da4100b-d031-4b54-aa61-4e6a34aa3735" />
+  <Project Path="YoloStretch/YoloStretch.csproj" Id="ba6ed297-b72a-4593-b1e8-e0888ba86a72" />
+  <Project Path="YoloV26Hack/YoloV26Hack.csproj" Id="c1a96cf1-dd41-47d2-8c2e-2e7a84e5a362" />
+</Solution>
