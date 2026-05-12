@@ -361,3 +361,7 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/Models/FasterRCNN-10.onnx
+/Models/yolo26n.onnx
+/Models/Yolo26s.onnx
+/Models/yolov9s.onnx
